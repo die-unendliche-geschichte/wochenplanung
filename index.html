@@ -35,109 +35,89 @@
       <div class="cell cell-time r19">19</div>
       <div class="cell cell-time r20">20</div>
 
-      <!-- ── Montag haushalt (col 2) ── -->
-      <div class="cell mo r6 fennek"></div>
-      <div class="cell mo r7 fruehstueck"></div>
-      <div class="cell mo r8 bela span-4"></div>
-      <!-- <div class="cell mo r9"></div> -->
-      <!-- <div class="cell mo r10"></div> -->
-      <!-- <div class="cell mo r11"></div> -->
-      <div class="cell mo r12 mittagessen span-2"></div>
-      <!-- <div class="cell mo r13"></div> -->
-      <div class="cell mo r14 bela span-3"></div>
-      <!-- <div class="cell mo r15"></div> -->
-      <!-- <div class="cell mo r16"></div> -->
-      <div class="cell mo r17 kinder-empfangen"></div>
-      <div class="cell mo r18 abendessen"></div>
-      <div class="cell mo r19 picknick"></div>
-      <div class="cell mo r20 einschlafen"></div>
-
-      <!-- ── Montag erwerbsarbeit (col 3) ── -->
-      <div class="cell mo erwerbsarbeit"></div>
-
-      <!-- ── Dienstag haushalt (col 4) ── -->
-      <div class="cell di r6 fennek"></div>
-      <div class="cell di r7 fruehstueck"></div>
-      <div class="cell di r8 villa-fahrt-1"></div>
-      <div class="cell di r9 home-office span-2"></div>
-      <!-- <div class="cell di r10"></div> -->
-      <div class="cell di r11 villa-fahrt-2"></div>
-      <div class="cell di r12 mittagessen"></div>
-      <div class="cell di r13 home-office-fennek span-4"></div>
-      <!-- <div class="cell di r14"></div> -->
-      <!-- <div class="cell di r15"></div> -->
-      <!-- <div class="cell di r16"></div> -->
-      <div class="cell di r17 kinder-empfangen"></div>
-      <div class="cell di r18 abendessen span-2"></div>
-      <!-- <div class="cell di r19"></div> -->
-      <div class="cell di r20 einschlafen"></div>
-
-      <!-- ── Dienstag erwerbsarbeit (col 5) ── -->
-      <div class="cell di erwerbsarbeit"></div>
-
-      <!-- ── Mittwoch haushalt (col 6) ── -->
-      <div class="cell mi r6 fennek"></div>
-      <div class="cell mi r7 fruehstueck"></div>
-      <div class="cell mi r8 bela span-4"></div>
-      <!-- <div class="cell mi r9"></div> -->
-      <!-- <div class="cell mi r10"></div> -->
-      <!-- <div class="cell mi r11"></div> -->
-      <div class="cell mi r12 mittagessen span-2"></div>
-      <!-- <div class="cell mi r13"></div> -->
-      <div class="cell mi r14 bela span-4"></div>
-      <!-- <div class="cell mi r15"></div> -->
-      <!-- <div class="cell mi r16"></div> -->
-      <!-- <div class="cell mi r17"></div> -->
-      <div class="cell mi r18 abendessen span-2"></div>
-      <!-- <div class="cell mi r19"></div> -->
-      <div class="cell mi r20 einschlafen"></div>
-
-      <!-- ── Mittwoch erwerbsarbeit (col 7) ── -->
-      <div class="cell mi erwerbsarbeit"></div>
-
-      <!-- ── Donnerstag haushalt (col 8) ── -->
-      <div class="cell do r6 fennek"></div>
-      <div class="cell do r7 fruehstueck"></div>
-      <div class="cell do r8 villa-fahrt-1"></div>
-      <div class="cell do r9 home-office span-2"></div>
-      <!-- <div class="cell do r10"></div> -->
-      <div class="cell do r11 villa-fahrt-2"></div>
-      <div class="cell do r12 mittagessen"></div>
-      <div class="cell do r13 home-office-fennek span-4"></div>
-      <!-- <div class="cell do r14"></div> -->
-      <!-- <div class="cell do r15"></div> -->
-      <!-- <div class="cell do r16"></div> -->
-      <div class="cell do r17 kinder-empfangen"></div>
-      <div class="cell do r18 abendessen span-2"></div>
-      <!-- <div class="cell do r19"></div> -->
-      <div class="cell do r20 einschlafen"></div>
-
-      <!-- ── Donnerstag erwerbsarbeit (col 9) ── -->
-      <div class="cell do erwerbsarbeit"></div>
-
-      <!-- ── Freitag haushalt (col 10) ── -->
-      <div class="cell fr r6 fennek"></div>
-      <div class="cell fr r7 fruehstueck"></div>
-      <div class="cell fr r8 bela span-4"></div>
-      <!-- <div class="cell fr r9"></div> -->
-      <!-- <div class="cell fr r10"></div> -->
-      <!-- <div class="cell fr r11"></div> -->
-      <div class="cell fr r12 mittagessen span-2"></div>
-      <!-- <div class="cell fr r13"></div> -->
-      <div class="cell fr r14 bela span-4"></div>
-      <!-- <div class="cell fr r15"></div> -->
-      <!-- <div class="cell fr r16"></div> -->
-      <!-- <div class="cell fr r17"></div> -->
-      <div class="cell fr r18 abendessen span-2"></div>
-      <!-- <div class="cell fr r19"></div> -->
-      <div class="cell fr r20 einschlafen"></div>
-
-      <!-- ── Freitag erwerbsarbeit (col 11) ── -->
-      <div class="cell fr erwerbsarbeit"></div>
+      <!-- Day columns rendered by JS below -->
 
     </div>
   </div>
   <script>
+    // ── Schedule ────────────────────────────────────────────────────
+    // Each entry: { from: startHour, to: endHour (inclusive), label: cssClass }
+    // Gaps between entries are left empty.
+    const schedule = {
+      mo: [
+        { from:  6, to:  6, label: 'fennek' },
+        { from:  7, to:  7, label: 'fruehstueck' },
+        { from:  8, to: 11, label: 'bela' },
+        { from: 12, to: 13, label: 'mittagessen' },
+        { from: 14, to: 16, label: 'bela' },
+        { from: 17, to: 17, label: 'kinder-empfangen' },
+        { from: 18, to: 18, label: 'abendessen' },
+        { from: 19, to: 19, label: 'picknick' },
+        { from: 20, to: 20, label: 'einschlafen' },
+      ],
+      di: [
+        { from:  6, to:  6, label: 'fennek' },
+        { from:  7, to:  7, label: 'fruehstueck' },
+        { from:  8, to:  8, label: 'villa-fahrt-1' },
+        { from:  9, to: 14, label: 'grau'},
+        { from: 15, to: 17, label: 'villa-fahrt-2' },
+        { from: 18, to: 19, label: 'abendessen' },
+        { from: 20, to: 20, label: 'einschlafen' },
+      ],
+      mi: [
+        { from:  6, to:  6, label: 'fennek' },
+        { from:  7, to:  7, label: 'fruehstueck' },
+        { from:  8, to: 11, label: 'bela' },
+        { from: 12, to: 13, label: 'mittagessen' },
+        { from: 14, to: 17, label: 'bela' },
+        { from: 18, to: 19, label: 'abendessen' },
+        { from: 20, to: 20, label: 'einschlafen' },
+      ],
+      do: [
+        { from:  6, to:  6, label: 'fennek' },
+        { from:  7, to:  7, label: 'fruehstueck' },
+        { from:  8, to:  8, label: 'villa-fahrt-1' },
+        { from:  9, to: 14, label: 'grau'},
+        { from: 15, to: 17, label: 'villa-fahrt-2' },
+        { from: 18, to: 19, label: 'abendessen' },
+        { from: 20, to: 20, label: 'einschlafen' },
+      ],
+      fr: [
+        { from:  6, to:  6, label: 'fennek' },
+        { from:  7, to:  7, label: 'fruehstueck' },
+        { from:  8, to: 11, label: 'bela' },
+        { from: 12, to: 13, label: 'mittagessen' },
+        { from: 14, to: 17, label: 'bela' },
+        { from: 18, to: 19, label: 'abendessen' },
+        { from: 20, to: 20, label: 'einschlafen' },
+      ],
+    };
+
+    // ── Renderer ─────────────────────────────────────────────────────
+    function renderSchedule() {
+      const grid = document.querySelector('.planner-grid');
+      const days = ['mo', 'di', 'mi', 'do', 'fr'];
+
+      days.forEach(day => {
+        (schedule[day] || []).forEach(ev => {
+          const span = ev.to - ev.from + 1;
+          const classes = ['cell', day, `r${ev.from}`, ev.label];
+          if (span > 1) classes.push(`span-${span}`);
+          const div = document.createElement('div');
+          div.className = classes.join(' ');
+          grid.appendChild(div);
+        });
+
+        // erwerbsarbeit: grey full-column placeholder + right border
+        const erw = document.createElement('div');
+        erw.className = `cell ${day} erwerbsarbeit`;
+        grid.appendChild(erw);
+      });
+    }
+
+    renderSchedule();
+
+    // ── Date filling via URL params ──────────────────────────────────
     const p = new URLSearchParams(window.location.search);
     let monday;
     if (p.has('date')) {

@@ -115,9 +115,20 @@ body {
 
 /* ── Row-spanning ────────────────────────────────────────────── */
 /* grid-row-end preserves the row-start set by the r* class */
-.span-2 { grid-row-end: span 2; }
-.span-3 { grid-row-end: span 3; }
-.span-4 { grid-row-end: span 4; }
+.span-2  { grid-row-end: span 2; }
+.span-3  { grid-row-end: span 3; }
+.span-4  { grid-row-end: span 4; }
+.span-5  { grid-row-end: span 5; }
+.span-6  { grid-row-end: span 6; }
+.span-7  { grid-row-end: span 7; }
+.span-8  { grid-row-end: span 8; }
+.span-9  { grid-row-end: span 9; }
+.span-10 { grid-row-end: span 10; }
+.span-11 { grid-row-end: span 11; }
+.span-12 { grid-row-end: span 12; }
+.span-13 { grid-row-end: span 13; }
+.span-14 { grid-row-end: span 14; }
+.span-15 { grid-row-end: span 15; }
 
 /* ── Labels ──────────────────────────────────────────────────── */
 /* Add a class here, apply it in HTML — no text needed in the markup */
@@ -152,7 +163,8 @@ body {
 
 
 
-.erwerbsarbeit{
+.erwerbsarbeit,
+.grau {
   background-color: lightgray;
 }
 
